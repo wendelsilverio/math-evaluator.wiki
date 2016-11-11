@@ -18,3 +18,4 @@ My URL will be: GET [https://math-evaluator.herokuapp.com/me?f=2+%2B+3](https://
 List of operators and functions available!
  
 * [Basic operators](Basics-operators)
+* [Trigonometric functions](Trigonometric-functions)
