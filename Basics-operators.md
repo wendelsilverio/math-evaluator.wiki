@@ -6,8 +6,4 @@ You can to use the four operators (addition, subtraction, multiplication, divisi
 
 > f = 2 * 5
 
-Or all together:
-
-> f = 2 * (1 + 3)
-
-> f = 2 * (1 + 3) - 5/2
+> f = 6 / 2
